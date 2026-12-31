@@ -60,3 +60,37 @@
 
 [Window: Welcome - sample5 - Visual Studio Code [Administrator] - at 2026-12-31T13:10:31] [LCONTROL]v
 git_add_greatest
+git_push
+[LCONTROL]c
+
+[Window: C:\Users\KPRCAS\Desktop\sample5>git commit -m "project" [master (root-commit) 4f1570a] project 1 file changed, 1 insertion(+) create mode 160000 greatest C:\Users\KPRCAS\Desktop\sample5>git branch -M main C:\Users\KPRCAS\Desktop\sample5>git push -u origin - at 2026-12-31T13:11:14] [LCONTROL]vis_this_pushed
+what_i_wat_[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]then_tell_e_[BACKSPACE][BACKSPACE]me_hp[BACKSPACE]ow_to_o[BACKSPACE]push
+
+
+[Window: Welcome - sample5 - Visual Studio Code [Administrator] - at 2026-12-31T13:12:10] [LCONTROL]v
+[LCONTROL]c
+
+[Window: C:\Users\KPRCAS\Desktop\sample5>git commit -m "project" [master (root-commit) 4f1570a] project 1 file changed, 1 insertion(+) create mode 160000 greatest C:\Users\KPRCAS\Desktop\sample5>git branch -M main C:\Users\KPRCAS\Desktop\sample5>git push -u origin - at 2026-12-31T13:12:21] [LCONTROL]v
+
+
+[Window: Welcome - sample5 - Visual Studio Code [Administrator] - at 2026-12-31T13:12:37] [LCONTROL]v
+[LCONTROL]v
+[LCONTROL]v
+
+
+[Window: deepana25bscit-max/appmobile - Google Chrome - at 2026-12-31T13:13:16] [LCONTROL][LSHIFT][LSHIFT][LSHIFT][LSHIFT]R
+
+[Window: Welcome - sample5 - Visual Studio Code [Administrator] - at 2026-12-31T13:15:35] [LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT]Build_my_complete_government_services_application_using_flutter_am[BACKSPACE]nd_dart[RSHIFT]
+important[RSHIFT];[RSHIFT]
+1.flutter_must_be_the_primary_frontend_framework[RSHIFT]
+2.develop_a_native_android_mobile_application[RSHIFT]
+3.use_dart_fp[BACKSPACE]or_all_application_logic[RSHIFT]
+4.use_firebase_authentication_fot[BACKSPACE]r_logic[RSHIFT]
+5.use_and_registration_cloud_firestore_as_the_main_backend_database[RSHIFT]
+6.use_firebase_storage_for_docyu[BACKSPACE][BACKSPACE]ument_mam+[BACKSPACE][BACKSPACE]nagement[RSHIFT]
+7.implement_responsive_flutter_widgets_and_material_3_design[RSHIFT]
+8.use_proper_flutter_folder_architecture_with_seprate_screens,widgets,models,services_and_repositories.[RSHIFT]
+do_not_replace_flutter_with_[LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT]HTML,[LSHIFT]CSS,[LSHIFT]React_or_a_e[BACKSPACE]web_application[RSHIFT]
+preseve_my_existing_government_services_project_features[RSHIFT]
+9.make_every_screen_functional_and_connect_all_features_to_th_backend
+i_want_40_commits
