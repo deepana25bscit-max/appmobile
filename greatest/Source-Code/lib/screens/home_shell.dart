@@ -10,6 +10,8 @@ import 'dashboard_screen.dart';
 import 'documents_screen.dart';
 import 'profile_screen.dart';
 import 'services_screen.dart';
+import 'settings_screen.dart';
+import 'status_summary_screen.dart';
 
 class HomeShell extends StatefulWidget {
   final UserProfile user;
@@ -44,6 +46,17 @@ class _HomeShellState extends State<HomeShell> {
     widget.serviceRepository.seedDefaultServicesIfEmpty().catchError((_) {});
   }
 
+  void _openDocumentsVault() {
+    Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => DocumentsScreen(
+          user: widget.user,
+          documentRepository: widget.documentRepository,
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final width = MediaQuery.sizeOf(context).width;
@@ -57,7 +70,7 @@ class _HomeShellState extends State<HomeShell> {
         documentRepository: widget.documentRepository,
         onNavigateToServices: () => setState(() => _selectedIndex = 1),
         onNavigateToApplications: () => setState(() => _selectedIndex = 2),
-        onNavigateToDocuments: () => setState(() => _selectedIndex = 3),
+        onNavigateToDocuments: _openDocumentsVault,
       ),
       ServicesScreen(
         user: widget.user,
@@ -68,8 +81,9 @@ class _HomeShellState extends State<HomeShell> {
         user: widget.user,
         applicationRepository: widget.applicationRepository,
       ),
-      DocumentsScreen(
+      StatusSummaryScreen(
         user: widget.user,
+        applicationRepository: widget.applicationRepository,
         documentRepository: widget.documentRepository,
       ),
       ProfileScreen(
@@ -77,6 +91,11 @@ class _HomeShellState extends State<HomeShell> {
         authRepository: widget.authRepository,
         currentThemeMode: widget.themeMode,
         onThemeModeChanged: widget.onThemeModeChanged,
+      ),
+      SettingsScreen(
+        currentThemeMode: widget.themeMode,
+        onThemeModeChanged: widget.onThemeModeChanged,
+        authRepository: widget.authRepository,
       ),
     ];
 
@@ -95,24 +114,29 @@ class _HomeShellState extends State<HomeShell> {
                   label: Text('Home'),
                 ),
                 NavigationRailDestination(
-                  icon: Icon(Icons.apps_outlined),
-                  selectedIcon: Icon(Icons.apps),
-                  label: Text('Services'),
+                  icon: Icon(Icons.layers_outlined),
+                  selectedIcon: Icon(Icons.layers),
+                  label: Text('Projects'),
                 ),
                 NavigationRailDestination(
-                  icon: Icon(Icons.assignment_outlined),
-                  selectedIcon: Icon(Icons.assignment),
-                  label: Text('Applications'),
+                  icon: Icon(Icons.folder_shared_outlined),
+                  selectedIcon: Icon(Icons.folder_shared),
+                  label: Text('Records'),
                 ),
                 NavigationRailDestination(
-                  icon: Icon(Icons.folder_outlined),
-                  selectedIcon: Icon(Icons.folder),
-                  label: Text('Documents'),
+                  icon: Icon(Icons.analytics_outlined),
+                  selectedIcon: Icon(Icons.analytics),
+                  label: Text('Status'),
                 ),
                 NavigationRailDestination(
                   icon: Icon(Icons.person_outline),
                   selectedIcon: Icon(Icons.person),
                   label: Text('Profile'),
+                ),
+                NavigationRailDestination(
+                  icon: Icon(Icons.settings_outlined),
+                  selectedIcon: Icon(Icons.settings),
+                  label: Text('Settings'),
                 ),
               ],
             ),
@@ -137,24 +161,29 @@ class _HomeShellState extends State<HomeShell> {
             label: 'Home',
           ),
           NavigationDestination(
-            icon: Icon(Icons.apps_outlined),
-            selectedIcon: Icon(Icons.apps),
-            label: 'Services',
+            icon: Icon(Icons.layers_outlined),
+            selectedIcon: Icon(Icons.layers),
+            label: 'Projects',
           ),
           NavigationDestination(
-            icon: Icon(Icons.assignment_outlined),
-            selectedIcon: Icon(Icons.assignment),
-            label: 'Track',
+            icon: Icon(Icons.folder_shared_outlined),
+            selectedIcon: Icon(Icons.folder_shared),
+            label: 'Records',
           ),
           NavigationDestination(
-            icon: Icon(Icons.folder_outlined),
-            selectedIcon: Icon(Icons.folder),
-            label: 'Vault',
+            icon: Icon(Icons.analytics_outlined),
+            selectedIcon: Icon(Icons.analytics),
+            label: 'Status',
           ),
           NavigationDestination(
             icon: Icon(Icons.person_outline),
             selectedIcon: Icon(Icons.person),
             label: 'Profile',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.settings_outlined),
+            selectedIcon: Icon(Icons.settings),
+            label: 'Settings',
           ),
         ],
       ),
