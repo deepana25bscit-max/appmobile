@@ -25,7 +25,7 @@ class CitizenServicesApp extends StatefulWidget {
 }
 
 class _CitizenServicesAppState extends State<CitizenServicesApp> {
-  ThemeMode _themeMode = ThemeMode.system;
+  ThemeMode _themeMode = ThemeMode.dark;
 
   late final AuthRepository _authRepository = AuthRepository();
   late final ServiceRepository _serviceRepository = ServiceRepository();

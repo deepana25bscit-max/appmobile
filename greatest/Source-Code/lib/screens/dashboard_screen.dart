@@ -9,6 +9,7 @@ import '../repositories/application_repository.dart';
 import '../repositories/document_repository.dart';
 import '../repositories/service_repository.dart';
 import '../theme/app_theme.dart';
+import '../widgets/animated_fade_slide.dart';
 import '../widgets/responsive_center.dart';
 import '../widgets/service_icon.dart';
 import '../widgets/stat_card.dart';
@@ -75,17 +76,21 @@ class DashboardScreen extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               // Hero Banner
-              Container(
-                width: double.infinity,
-                padding: const EdgeInsets.all(20),
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    colors: [scheme.primary, AppTheme.secondaryAccent],
-                    begin: Alignment.topLeft,
-                    end: Alignment.bottomRight,
+              AnimatedFadeSlide(
+                child: Container(
+                  width: double.infinity,
+                  padding: const EdgeInsets.all(22),
+                  decoration: BoxDecoration(
+                    gradient: AppTheme.heroGradient,
+                    borderRadius: BorderRadius.circular(24),
+                    boxShadow: [
+                      BoxShadow(
+                        color: AppTheme.primaryBlue.withValues(alpha: 0.35),
+                        blurRadius: 24,
+                        offset: const Offset(0, 10),
+                      ),
+                    ],
                   ),
-                  borderRadius: BorderRadius.circular(20),
-                ),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
@@ -133,6 +138,7 @@ class DashboardScreen extends StatelessWidget {
                     ),
                   ],
                 ),
+              ),
               ),
               const SizedBox(height: 20),
 
